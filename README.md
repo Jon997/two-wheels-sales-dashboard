@@ -36,4 +36,4 @@ Power BI, DAX, Power Query and Excel
 
 ## Authors
 
-Jonas Mendy and Mamadou Barry
+Jonas Mendy and Mamadou Barry. This started as a course project at HSE University.
